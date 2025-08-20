@@ -14,7 +14,7 @@
 
 ---
 
-## 📋 Quick Links
+## Quick Links
 
 | Resource | Link |
 |----------|------|
