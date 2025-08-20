@@ -1,6 +1,7 @@
 # Google Summer of Code 2025 - Final Report
 ## Modernizing Java PathFinder Extensions: Support for Java 11/17 Features
 
+**[View Interactive Portfolio Website](https://mahmoud-khawaja.github.io/GSoC2025-The-Jpf-Team/)**
 ---
 
 ### Student Information
@@ -10,6 +11,18 @@
 **Organization:** The JPF team  
 **Mentor:** Cyrille Artho  
 **Project Duration:** May 2025 - September 2025
+
+---
+
+## 📋 Quick Links
+
+| Resource | Link |
+|----------|------|
+| **Interactive Portfolio** | [View Website](https://mahmoud-khawaja.github.io/GSoC2025-The-Jpf-Team/) |
+| **Technical Report (PDF)** | [Download](https://mahmoud-khawaja.github.io/GSoC2025-The-Jpf-Team/gsoc-2025-final-report.pdf) |
+| **JPF-Core Repository** | [14 Pull Requests](https://github.com/javapathfinder/jpf-core) |
+| **JPF-NAS Repository** | [1 Major PR](https://github.com/javapathfinder/jpf-nas) |
+| **JPF-NHandler Repository** | [1 Pull Request](https://github.com/javapathfinder/jpf-nhandler) |
 
 ---
 
