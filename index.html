@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud Khawaja - GSoC 2025 Final Report</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Mahmoud Khawaja</h2>
+                <span>GSoC 2025</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#abstract" class="nav-link">Abstract</a>
+                <a href="#jpf-core" class="nav-link">JPF-Core</a>
+                <a href="#jpf-nas" class="nav-link">JPF-NAS</a>
+                <a href="#jpf-nhandler" class="nav-link">JPF-NHandler</a>
+                <a href="#impact" class="nav-link">Impact</a>
+                <a href="#report" class="nav-link">Technical Report</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Google Summer of Code 2025
+                    <span class="gradient-text">Final Work Product</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    Modernizing Java PathFinder Extensions: Support for Java 11/17 Features
+                </h2>
+                <div class="hero-info">
+                    <div class="info-card">
+                        <h3>Student</h3>
+                        <p><strong>Mahmoud Khawaja</strong></p>
+                        <p><i class="fab fa-github"></i> <a href="https://github.com/Mahmoud-Khawaja">Mahmoud-Khawaja</a></p>
+                        <p><i class="fas fa-envelope"></i> mahmoud.khawaja97@gmail.com</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Project Details</h3>
+                        <p><strong>Organization:</strong> The JPF team</p>
+                        <p><strong>Mentor:</strong> Cyrille Artho</p>
+                        <p><strong>Duration:</strong> May - September 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Abstract Section -->
+    <section id="abstract" class="section">
+        <div class="container">
+            <h2 class="section-title">Project Abstract</h2>
+            <div class="abstract-content">
+                <p class="lead">
+                    This project successfully modernized the Java PathFinder (JPF) ecosystem to support Java 11 and Java 17 features, 
+                    addressing critical compatibility issues that prevented JPF from analyzing contemporary Java applications.
+                </p>
+                <p>
+                    Over five months, I implemented <strong>16 significant pull requests</strong> across three key repositories: 
+                    <a href="https://github.com/javapathfinder/jpf-core">JPF-Core</a> (14 PRs), 
+                    <a href="https://github.com/javapathfinder/jpf-nas">JPF-NAS</a> (1 comprehensive PR), and 
+                    <a href="https://github.com/javapathfinder/jpf-nhandler">JPF-NHandler</a> (1 PR).
+                </p>
+                
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Java Records Support</h3>
+                        <p>Automatic method generation with deep equality checking</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-link"></i>
+                        <h3>Bootstrap Methods</h3>
+                        <p>Dynamic method invocation for modern Java features</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Sealed Classes</h3>
+                        <p>Inheritance constraints and validation for Java 17</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-network-wired"></i>
+                        <h3>SharedSecrets</h3>
+                        <p>Java 11+ networking compatibility interfaces</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-tools"></i>
+                        <h3>Build Modernization</h3>
+                        <p>Complete migration from Ant to Gradle</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-vial"></i>
+                        <h3>Testing Framework</h3>
+                        <p>Enhanced CI/CD with parallel testing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JPF-Core Section -->
+    <section id="jpf-core" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">JPF-Core Contributions</h2>
+            <p class="section-subtitle">14 Pull Requests - Foundation Engine Modernization</p>
+            
+            <div class="pr-table-container">
+                <table class="pr-table">
+                    <thead>
+                        <tr>
+                            <th>PR #</th>
+                            <th>Title & Link</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="pr-number">#556</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/556" class="pr-link"><strong>Enhanced SharedSecrets for Java 11 integration</strong></a></td>
+                            <td>Added JavaNetInetAddressAccess and JavaSecurityAccess interfaces to SharedSecrets with missing accessor methods for Java 11 compatibility</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#554</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/554" class="pr-link"><strong>Added direct execution for records</strong></a></td>
+                            <td>Implemented direct execution optimization for Java record types in INVOKEDYNAMIC bytecode handling</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#553</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/553" class="pr-link"><strong>Added JavaNetSocketAccess support to SharedSecrets</strong></a></td>
+                            <td>Added socket access support to SharedSecrets for network-related JPF extensions to function with Java 11</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#552</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/552" class="pr-link"><strong>Added the direct approach for handling lambda</strong></a></td>
+                            <td>Implemented direct approach for lambda expression handling with enhanced bootstrap method processing</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#550</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/550" class="pr-link"><strong>String concat call site</strong></a></td>
+                            <td>Implemented call site generation for string concatenation operations using StringConcatFactory</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#545</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/545" class="pr-link"><strong>Sealed classes full</strong></a></td>
+                            <td>Complete implementation of Java 17 sealed classes with inheritance constraints and validation</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#543</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/543" class="pr-link"><strong>Enabled ParallelTesting</strong></a></td>
+                            <td>Enhanced build system with parallel testing capabilities and improved CI/CD workflows</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#540</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/540" class="pr-link"><strong>Fixed the field access for records</strong></a></td>
+                            <td>Fixed field access mechanisms for Java record types with proper final field handling</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#530</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/530" class="pr-link"><strong>Adding support for internals</strong></a></td>
+                            <td>Major implementation of Java record internals including bootstrap methods, equals(), hashCode(), toString()</td>
+                        </tr>
+                        <tr>
+                            <td><span class="pr-number">#528</span></td>
+                            <td><a href="https://github.com/javapathfinder/jpf-core/pull/528" class="pr-link"><strong>Class version check</strong></a></td>
+                            <td>Updated class version validation to accept Java 17 bytecode (version 61)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="technical-highlights">
+                <h3>Technical Highlights</h3>
+                <div class="highlight-grid">
+                    <div class="highlight-card">
+                        <h4><i class="fas fa-database"></i> Java Records Implementation</h4>
+                        <ul>
+                            <li>Automatic generation of equals(), hashCode(), and toString() methods</li>
+                            <li>Deep equality checking for complex types and arrays</li>
+                            <li>Generic record support with proper type parameters</li>
+                            <li>Integration with JPF's object lifecycle management</li>
+                        </ul>
+                    </div>
+                    <div class="highlight-card">
+                        <h4><i class="fas fa-rocket"></i> Bootstrap Methods & Call Sites</h4>
+                        <ul>
+                            <li>StringConcatFactory for modern string concatenation</li>
+                            <li>LambdaMetafactory for dynamic lambda initialization</li>
+                            <li>Method handle resolution for dynamic invocation</li>
+                            <li>Direct execution optimization for record methods</li>
+                        </ul>
+                    </div>
+                    <div class="highlight-card">
+                        <h4><i class="fas fa-lock"></i> Sealed Classes Support</h4>
+                        <ul>
+                            <li>Compile-time and runtime constraint validation</li>
+                            <li>Inheritance restriction enforcement</li>
+                            <li>Permitted subclasses declaration handling</li>
+                            <li>Pattern matching infrastructure foundation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JPF-NAS Section -->
+    <section id="jpf-nas" class="section">
+        <div class="container">
+            <h2 class="section-title">JPF-NAS Contributions</h2>
+            <p class="section-subtitle">1 Comprehensive Pull Request - Network Simulation Modernization</p>
+            
+            <div class="major-pr">
+                <div class="pr-header">
+                    <span class="pr-number-large">#5</span>
+                    <div class="pr-details">
+                        <h3><a href="https://github.com/javapathfinder/jpf-nas/pull/5" class="pr-link">Gradle support</a></h3>
+                        <p>Comprehensive migration to Gradle build system with Java 11 support, including 24 commits covering build modernization, socket implementation, and peer class development</p>
+                        <div class="pr-stats">
+                            <span class="addition">+1,952 additions</span>
+                            <span class="deletion">-1,202 deletions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="implementation-details">
+                <h3>Technical Implementation</h3>
+                <div class="detail-grid">
+                    <div class="detail-card">
+                        <h4><i class="fas fa-hammer"></i> Build System Modernization</h4>
+                        <ul>
+                            <li>Complete Gradle migration with Java 11 compatibility</li>
+                            <li>Automated testing with JUnit framework integration</li>
+                            <li>GitHub Actions CI/CD workflow implementation</li>
+                            <li>Custom JAR creation for model classes and examples</li>
+                        </ul>
+                    </div>
+                    <div class="detail-card">
+                        <h4><i class="fas fa-plug"></i> Java 11 Socket Support</h4>
+                        <ul>
+                            <li><code>JPF_java_net_PlainSocketImpl</code>: Socket initialization</li>
+                            <li><code>JPF_java_net_InetAddress</code>: Address management</li>
+                            <li><code>JPF_java_net_SocketCleanable</code>: Resource cleanup</li>
+                            <li><code>JPF_jdk_internal_ref_CleanerFactory</code>: Cleaner integration</li>
+                        </ul>
+                    </div>
+                    <div class="detail-card">
+                        <h4><i class="fas fa-bug"></i> Critical Compatibility Resolution</h4>
+                        <ul>
+                            <li>Fixed SharedSecrets NoSuchMethodException issues</li>
+                            <li>Resolved module system conflicts with --patch-module</li>
+                            <li>Implemented ExtendedSocketOptions peer classes</li>
+                            <li>Enhanced classpath configuration for JPF testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JPF-NHandler Section -->
+    <section id="jpf-nhandler" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">JPF-NHandler Contributions</h2>
+            <p class="section-subtitle">1 Pull Request - Native Method Handling Modernization</p>
+            
+            <div class="pr-summary">
+                <div class="pr-card">
+                    <span class="pr-number">#15</span>
+                    <div class="pr-content">
+                        <h3><a href="https://github.com/javapathfinder/jpf-nhandler/pull/15" class="pr-link">Gradle java 11</a></h3>
+                        <p>Migrated build system to Gradle with Java 11 compatibility, resolved API dependencies, and excluded deprecated Google Translate examples</p>
+                        <div class="pr-features">
+                            <span class="feature-tag">Java 11 Compatibility</span>
+                            <span class="feature-tag">Dynamic Path Resolution</span>
+                            <span class="feature-tag">API Cleanup</span>
+                            <span class="feature-tag">Integration Testing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="section">
+        <div class="container">
+            <h2 class="section-title">Impact & Results</h2>
+            
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Immediate Benefits</h3>
+                    <ul>
+                        <li><strong>Modern Java Support:</strong> JPF can analyze Java 11/17 applications with Records, Sealed Classes, and enhanced APIs</li>
+                        <li><strong>Framework Compatibility:</strong> Support for contemporary frameworks using modern Java features</li>
+                        <li><strong>Build Modernization:</strong> Improved development workflow through Gradle and GitHub Actions</li>
+                        <li><strong>Performance Enhancement:</strong> Parallel testing and optimized bootstrap method handling</li>
+                    </ul>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Long-term Value</h3>
+                    <ul>
+                        <li><strong>Community Growth:</strong> Expanded user base to modern Java developers</li>
+                        <li><strong>Future Foundation:</strong> Established patterns for upcoming Java version support</li>
+                        <li><strong>Best Practices:</strong> Enhanced documentation, testing, and build practices</li>
+                        <li><strong>Ecosystem Health:</strong> Modernized infrastructure for sustained development</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="challenges-section">
+                <h3>Major Challenges & Solutions</h3>
+                <div class="challenge-grid">
+                    <div class="challenge-card">
+                        <h4>Java Module System Integration</h4>
+                        <p><strong>Challenge:</strong> Conflicts between JPF model classes and JPMS</p>
+                        <p><strong>Solution:</strong> Implemented --patch-module compilation approach</p>
+                    </div>
+                    <div class="challenge-card">
+                        <h4>Bootstrap Method Complexity</h4>
+                        <p><strong>Challenge:</strong> Understanding JVM invokedynamic instructions</p>
+                        <p><strong>Solution:</strong> Created robust call site generation framework</p>
+                    </div>
+                    <div class="challenge-card">
+                        <h4>SharedSecrets API Changes</h4>
+                        <p><strong>Challenge:</strong> Java 11 NoSuchMethodException issues</p>
+                        <p><strong>Solution:</strong> Implemented proper interface registration</p>
+                    </div>
+                    <div class="challenge-card">
+                        <h4>Record Type Semantics</h4>
+                        <p><strong>Challenge:</strong> Ensuring JVM-precise method generation</p>
+                        <p><strong>Solution:</strong> Comprehensive implementation with lifecycle integration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Report Section -->
+    <section id="report" class="section bg-dark">
+        <div class="container">
+            <div class="report-content">
+                <h2 class="section-title white">Complete Technical Documentation</h2>
+                <p class="white">Access the comprehensive technical report with detailed implementation analysis, code examples, and complete project documentation.</p>
+                
+                <div class="report-links">
+                    <a href="./gsoc-2025-final-report.pdf" class="btn btn-primary">
+                        <i class="fas fa-file-pdf"></i>
+                        Download Complete Technical Report (PDF)
+                    </a>
+                    <div class="repo-links">
+                        <h3>Primary Repositories</h3>
+                        <div class="repo-grid">
+                            <a href="https://github.com/javapathfinder/jpf-core" class="repo-link">
+                                <i class="fab fa-github"></i>
+                                <span>JPF-Core</span>
+                            </a>
+                            <a href="https://github.com/javapathfinder/jpf-nas" class="repo-link">
+                                <i class="fab fa-github"></i>
+                                <span>JPF-NAS</span>
+                            </a>
+                            <a href="https://github.com/javapathfinder/jpf-nhandler" class="repo-link">
+                                <i class="fab fa-github"></i>
+                                <span>JPF-NHandler</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Acknowledgments</h3>
+                    <p>Special thanks to <strong>Cyrille Artho</strong> for exceptional mentorship, <strong>The JPF Team</strong> for project acceptance, and <strong>Google Summer of Code</strong> for this transformative opportunity.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p><i class="fab fa-github"></i> <a href="https://github.com/Mahmoud-Khawaja">Mahmoud-Khawaja</a></p>
+                    <p><i class="fas fa-envelope"></i> mahmoud.khawaja97@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mahmoud Khawaja - Google Summer of Code Final Report</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
